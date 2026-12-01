@@ -1,5 +1,9 @@
 # Konsole Day/Night
 
+> **Note:** the "How it works", "Requirements" and "Troubleshooting" sections of this README were written by an AI
+> assistant (Particle-1) on the maintainer's behalf on 2026-12-01, by reading the code. The original daemon and its
+> setup notes are the maintainer's; corrections welcome.
+
 A daemon that switches your Konsole colour profile when Plasma flips between dark and light mode. Plasma
 changes its own colours on schedule or on sunrise and sunset; the terminal does not, and a light background in a
 dark session is the sort of thing you notice twenty times a day.
